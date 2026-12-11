@@ -1,0 +1,21 @@
+# Health Insurance Interest Response Prediction
+# Python 3.10 - 3.12 recommended (TensorFlow does not yet support every newest Python release)
+
+# Data handling
+numpy>=1.26
+pandas>=2.2
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+
+# Classical machine learning
+scikit-learn>=1.4
+
+# Deep learning (ANN section; Keras 3 API is used in the notebook)
+tensorflow>=2.16
+keras>=3.0
+
+# Notebook environment
+jupyter>=1.0
+ipykernel>=6.29
